@@ -1,0 +1,46 @@
+﻿@model DotNet1.Model.ApprovazioneViewModel
+<!-- Modal -->
+
+
+<div class="modal fade" id="mod-stato" tabindex="-1" role="dialog" aria-labelledby="addContactLabel" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <!-- Modal content-->
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="addContactLabel">Gestione Richiesta</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+
+
+            <div class="modal-body">
+                <form id="idnuovattività" asp-page-handler="Approva" method="post">
+                    Nominativo<br />
+                    @Html.DisplayFor(m => m.Nome) &nbsp; @Html.DisplayFor(m => m.Cognome) <br /> <br />
+                    Dipartimento<br />
+                    @Html.DisplayFor(m => m.Dipartimento) <br /><br />
+                    Data registrazione <br />
+                    @Html.DisplayFor(m => m.DataRegistrazione) <br /><br />
+                    Stato approvazione<br />
+                    <input asp-for="@Model.Stato.Stato" value="@Model.Stato.Stato" class="form-control" /><br /><br />
+                    Note<br />
+                    <input asp-for="@Model.Stato.Note" value="@Model.Stato.Note" class="form-control" /> <br /><br />
+
+                    <input type="hidden" asp-for="@Model.IDRegistrazione" value="@Model.IDRegistrazione" />
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Annulla</button>
+                    <button type="submit" class="btn btn-primary">Salva</button>
+
+                </form>
+            </div>
+            <br />
+            <div class="modal-footer">
+
+                @{
+                    DateTime? dataUltimaModifica = Model.Stato.DataModifica;
+                    string formattedDateTime = dataUltimaModifica.HasValue ? dataUltimaModifica.Value.ToString("dd/MM/yyyy HH:mm") : "Data non disponibile";
+                }
+
+                Modificata da @Model.Stato.AutoreModifica il @formattedDateTime
+            </div>
+        </div>
+    </div>
+</div>

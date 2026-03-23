@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\CorsoDotNet\\DotNet1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{62492CDD-2F0A-1B8B-FAF7-4753A6A63800}|DotNet1.csproj|c:\\corsodotnet\\dotnet1\\pages\\gestioneregistrazioni.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62492CDD-2F0A-1B8B-FAF7-4753A6A63800}|DotNet1.csproj|solutionrelative:pages\\gestioneregistrazioni.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62492CDD-2F0A-1B8B-FAF7-4753A6A63800}|DotNet1.csproj|c:\\corsodotnet\\dotnet1\\pages\\_approvazionemodalepartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62492CDD-2F0A-1B8B-FAF7-4753A6A63800}|DotNet1.csproj|solutionrelative:pages\\_approvazionemodalepartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62492CDD-2F0A-1B8B-FAF7-4753A6A63800}|DotNet1.csproj|c:\\corsodotnet\\dotnet1\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62492CDD-2F0A-1B8B-FAF7-4753A6A63800}|DotNet1.csproj|solutionrelative:pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62492CDD-2F0A-1B8B-FAF7-4753A6A63800}|DotNet1.csproj|c:\\corsodotnet\\dotnet1\\areas\\identity\\pages\\account\\manage\\enableauthenticator.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62492CDD-2F0A-1B8B-FAF7-4753A6A63800}|DotNet1.csproj|solutionrelative:areas\\identity\\pages\\account\\manage\\enableauthenticator.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62492CDD-2F0A-1B8B-FAF7-4753A6A63800}|DotNet1.csproj|c:\\corsodotnet\\dotnet1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62492CDD-2F0A-1B8B-FAF7-4753A6A63800}|DotNet1.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62492CDD-2F0A-1B8B-FAF7-4753A6A63800}|DotNet1.csproj|c:\\corsodotnet\\dotnet1\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{62492CDD-2F0A-1B8B-FAF7-4753A6A63800}|DotNet1.csproj|solutionrelative:scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62492CDD-2F0A-1B8B-FAF7-4753A6A63800}|DotNet1.csproj|c:\\corsodotnet\\dotnet1\\dotnet1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{62492CDD-2F0A-1B8B-FAF7-4753A6A63800}|DotNet1.csproj|solutionrelative:dotnet1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_ApprovazioneModalePartial.cshtml",
+              "DocumentMoniker": "C:\\CorsoDotNet\\DotNet1\\Pages\\_ApprovazioneModalePartial.cshtml",
+              "RelativeDocumentMoniker": "Pages\\_ApprovazioneModalePartial.cshtml",
+              "ToolTip": "C:\\CorsoDotNet\\DotNet1\\Pages\\_ApprovazioneModalePartial.cshtml",
+              "RelativeToolTip": "Pages\\_ApprovazioneModalePartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T11:21:07.3Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EnableAuthenticator.cshtml",
+              "DocumentMoniker": "C:\\CorsoDotNet\\DotNet1\\Areas\\Identity\\Pages\\Account\\Manage\\EnableAuthenticator.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Manage\\EnableAuthenticator.cshtml",
+              "ToolTip": "C:\\CorsoDotNet\\DotNet1\\Areas\\Identity\\Pages\\Account\\Manage\\EnableAuthenticator.cshtml",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Manage\\EnableAuthenticator.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T10:49:57.615Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\CorsoDotNet\\DotNet1\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\CorsoDotNet\\DotNet1\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACsAAABrAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T09:42:08.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "C:\\CorsoDotNet\\DotNet1\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "ScaffoldingReadMe.txt",
+              "ToolTip": "C:\\CorsoDotNet\\DotNet1\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-10-30T09:37:23.585Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DotNet1.csproj",
+              "DocumentMoniker": "C:\\CorsoDotNet\\DotNet1\\DotNet1.csproj",
+              "RelativeDocumentMoniker": "DotNet1.csproj",
+              "ToolTip": "C:\\CorsoDotNet\\DotNet1\\DotNet1.csproj",
+              "RelativeToolTip": "DotNet1.csproj",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-30T09:29:28.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GestioneRegistrazioni.cshtml.cs",
+              "DocumentMoniker": "C:\\CorsoDotNet\\DotNet1\\Pages\\GestioneRegistrazioni.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\GestioneRegistrazioni.cshtml.cs",
+              "ToolTip": "C:\\CorsoDotNet\\DotNet1\\Pages\\GestioneRegistrazioni.cshtml.cs",
+              "RelativeToolTip": "Pages\\GestioneRegistrazioni.cshtml.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAWwGIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T09:11:24.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\CorsoDotNet\\DotNet1\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\CorsoDotNet\\DotNet1\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T09:09:58.225Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

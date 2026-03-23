@@ -1,0 +1,81 @@
+@page
+@model DotNet1.Pages.RegistrazioneModel;
+
+@{
+    Layout = "_Layout";
+}
+
+
+<p>
+    <h1>Modulo di registrazione all'evento "La mia prima Applicazione Web ASP.NET Core".</h1>
+</p>
+
+
+<div class="container mt-4">
+    <form method="post">
+        <div class="row mb-3">
+            <div class="col-md-6">
+                <label asp-for="Registrazione.Nome" class="form-label">Nome</label>
+                <input asp-for="Registrazione.Nome"  class="form-control" />
+                <span asp-validation-for="Registrazione.Nome" class="text-danger"></span>
+            </div>
+
+            <div class="col-md-6">
+                <label asp-for="Registrazione.Cognome" class="form-label">Cognome</label>
+                <input asp-for="Registrazione.Cognome"  class="form-control" />
+                <span asp-validation-for="Registrazione.Cognome" class="text-danger"></span>
+            </div>
+
+            <div class="col-md-6">
+                <label asp-for="Registrazione.Cognome" class="form-label">Matricola</label>
+                <input asp-for="Registrazione.Matricola"  class="form-control" />
+                <span asp-validation-for="Registrazione.Matricola" class="text-danger"></span>
+            </div>
+
+            <div class="col-md-6">
+                <label asp-for="Registrazione.Email" class="form-label">Email</label>
+                <input asp-for="Registrazione.Email" class="form-control" required title="Inserire un indirizzo email" />
+                <span asp-validation-for="Registrazione.Email" class="text-danger"></span>
+            </div>
+
+            <div class="col-md-6">
+                <label asp-for="Registrazione.Dipartimento" class="form-label">Dipartimento</label>
+                <select asp-for="Registrazione.Dipartimento" asp-items="@Model.Dipartimenti"
+                        required class="form-select"></select>
+                <span asp-validation-for="Registrazione.Dipartimento" class="text-danger"></span>
+
+            </div>
+
+
+            <div class="col-12 mt-3">
+                <button type="submit" class="btn btn-primary">Invia</button>
+            </div>
+        </div>
+    </form>
+
+    @if (Model.Errore)
+    {
+        <p class="mt-40" color="red">
+            <hr />
+            @Model.Messaggio
+        </p>
+
+    }
+    else
+    {
+        <p class="mt-40">
+            <hr />
+            @Model.Messaggio
+        </p>
+    }
+</div>
+
+
+@section JQuery {
+    <partial name="_JQueryPartial" />
+}
+
+@section Validazione {
+    <partial name="_ValidationScriptsPartial" />
+}
+
